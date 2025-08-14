@@ -4,6 +4,12 @@ title: string
 
 banner: String;
 
+active_period_from: LocalDateTime
+
+active_period_to: LocalDateTime
+
+banner_type: string
+
 views: number
 
 status: sting (active/ disable)
