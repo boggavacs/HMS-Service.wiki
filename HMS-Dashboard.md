@@ -2,6 +2,8 @@
 
 title: string
 
+banner: String;
+
 views: number
 
 status: sting (active/ disable)
