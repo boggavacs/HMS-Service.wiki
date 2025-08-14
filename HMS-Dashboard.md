@@ -1,1 +1,18 @@
-Welcome to the HMS-Service wiki!
+### JSON schema: Discussion board
+
+title: string
+
+views: number
+
+status: sting (active/ disable)
+
+author: string
+
+created_at:DateTime
+
+published_at:DateTime
+
+modified_atDateTime
+
+expire_at: DateTime
+
